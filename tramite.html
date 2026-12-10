@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="imagenes.jpg/IMAGENES_PNG.png/autobus.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Pasaje en Línea - Flota Babahoyo Interprovincial (FBI)</title>
+</head>
+<body>
+
+    <header>
+        <h1>FLOTA BABAHOYO INTERPROVINCIAL - FBI</h1>
+        <p>Formulario en línea para reserva de pasaje interprovincial</p>
+
+        <search>
+            <form action="index.html" method="get">
+                <label for="buscar-tramite">Buscar rutas o información:</label>
+                <input type="search" id="buscar-tramite" name="q" placeholder="Ej. Babahoyo - Baba">
+                <button type="submit">Buscar</button>
+            </form>
+        </search>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#rutas">Rutas y tarifas</a></li>
+                <li><a href="index.html#historia-avisos">Historia y avisos</a></li>
+                <li><a href="tramite.html" aria-current="page">Reserva de pasaje en línea</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="titulo-formulario">
+            <h2 id="titulo-formulario">Reserva de pasaje</h2>
+            <p>Complete los campos obligatorios (*) para registrar su solicitud de reserva.</p>
+
+            <form action="tramite.html" method="post">
+                <fieldset>
+                    <legend>1. Datos del pasajero</legend>
+
+                    <div>
+                        <label for="nombres">Nombres completos (*):</label>
+                        <input type="text" id="nombres" name="nombres" required minlength="3" maxlength="60" autocomplete="given-name" title="Escriba sus nombres completos (al menos 3 caracteres).">
+                    </div>
+
+                    <div>
+                        <label for="apellidos">Apellidos completos (*):</label>
+                        <input type="text" id="apellidos" name="apellidos" required minlength="3" maxlength="60" autocomplete="family-name" title="Escriba sus apellidos completos (al menos 3 caracteres).">
+                    </div>
+
+                    <div>
+                        <label for="cedula">Cédula de ciudadanía ecuatoriana (10 dígitos sin guion) (*):</label>
+                        <input type="text" id="cedula" name="cedula" required minlength="10" maxlength="10" pattern="[0-9]{10}" inputmode="numeric" title="Ingrese 10 números de cédula sin guiones ni espacios, por ejemplo: 1204567890.">
+                    </div>
+
+                    <div>
+                        <label for="correo">Correo electrónico (*):</label>
+                        <input type="email" id="correo" name="correo" required autocomplete="email" inputmode="email" title="Ingrese un correo válido, por ejemplo: pasajero@correo.com.">
+                    </div>
+
+                    <div>
+                        <label for="celular">Teléfono celular ecuatoriano (*):</label>
+                        <input type="tel" id="celular" name="celular" required minlength="10" maxlength="10" pattern="09[0-9]{8}" autocomplete="tel" inputmode="tel" title="Ingrese un celular de 10 dígitos que comience con 09, por ejemplo: 0993538717.">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Detalles del viaje y tarifa</legend>
+
+                    <div>
+                        <label for="ruta">Ruta (*):</label>
+                        <select id="ruta" name="ruta" required title="Seleccione una ruta disponible de la cooperativa.">
+                            <option value="">-- Seleccione una ruta --</option>
+                            <option value="babahoyo-guayaquil">Babahoyo - Guayaquil ($2.52)</option>
+                            <option value="guayaquil-babahoyo">Guayaquil - Babahoyo ($2.52)</option>
+                            <option value="babahoyo-baba">Babahoyo - Baba ($1.01)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="fecha-viaje">Fecha de viaje (*):</label>
+                        <input type="date" id="fecha-viaje" name="fecha_viaje" required min="2026-12-09" max="2027-06-09" aria-describedby="ayuda-fecha" title="Seleccione una fecha desde hoy hasta dentro de 6 meses.">
+                        <small id="ayuda-fecha">Puede reservar desde hoy hasta con 6 meses de anticipación.</small>
+                    </div>
+
+                    <div>
+                        <label for="cantidad">Cantidad de pasajes (1 a 5) (*):</label>
+                        <input type="number" id="cantidad" name="cantidad" required min="1" max="5" value="1" inputmode="numeric" title="Ingrese un número entre 1 y 5 pasajes.">
+                    </div>
+
+                    <fieldset>
+                        <legend>Tipo de tarifa (*):</legend>
+                        <div>
+                            <input type="radio" id="tarifa-normal" name="tipo_tarifa" value="normal" required checked>
+                            <label for="tarifa-normal">Tarifa normal</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="tarifa-preferencial" name="tipo_tarifa" value="preferencial">
+                            <label for="tarifa-preferencial">Tarifa preferencial (tercera edad, discapacidad o estudiante)</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Servicios adicionales (opcional)</legend>
+                        <div>
+                            <input type="checkbox" id="equipaje-bodega" name="servicios[]" value="equipaje_bodega">
+                            <label for="equipaje-bodega">Equipaje adicional en bodega</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="asistencia-embarque" name="servicios[]" value="asistencia_embarque">
+                            <label for="asistencia-embarque">Solicito asistencia al abordar</label>
+                        </div>
+                    </fieldset>
+
+                    <div>
+                        <label for="observaciones">Observaciones adicionales (opcional):</label>
+                        <textarea id="observaciones" name="observaciones" rows="3" maxlength="200" placeholder="Indique si necesita algún detalle especial para su viaje."></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Protección de datos personales y envío</legend>
+
+                    <div>
+                        <input type="checkbox" id="consentimiento-lopdp" name="consentimiento_lopdp" required title="Debe marcar esta casilla para autorizar el uso de sus datos conforme a la LOPDP.">
+                        <label for="consentimiento-lopdp">
+                            Autorizo a la Flota Babahoyo Interprovincial (FBI) el tratamiento de mis datos personales para gestionar esta reserva de pasaje, de acuerdo con la Ley Orgánica de Protección de Datos Personales del Ecuador (LOPDP). (*)
+                        </label>
+                    </div>
+
+                    <p><strong>Nota:</strong> Esta solicitud de reserva no realiza cobros en línea; el pago se coordina en boletería.</p>
+
+                    <div>
+                        <button type="submit">Enviar reserva</button>
+                        <button type="reset">Limpiar campos</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+        <aside aria-label="Información de contacto y retiro">
+            <h2>Recordatorio para el pasajero</h2>
+            <p>Acuda con anticipación a la boletería o terminal y lleve su cédula de ciudadanía original.</p>
+            <p>Teléfono de contacto: <a href="tel:+593993538717">099 353 8717</a></p>
+        </aside>
+    </main>
+
+    <footer>
+        <address>
+            Flota Babahoyo Interprovincial (FBI) - Sucre y Av. 5 de Junio, Babahoyo, Ecuador.<br>
+            Correo: <a href="mailto:info@cooperativafbi.ec">info@cooperativafbi.ec</a> | Última actualización: <time datetime="2026-12-09">9 de diciembre de 2026</time>
+        </address>
+    </footer>
+
+</body>
+</html>

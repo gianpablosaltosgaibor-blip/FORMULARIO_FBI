@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="autobus.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flota Babahoyo Interprovincial - FBI</title>
+</head>
+<body>
+
+    <header>
+        <h1>FLOTA BABAHOYO INTERPROVINCIAL - FBI</h1>
+        <p><em>Bienvenidos: esta es una página web de la Flota Babahoyo Interprovincial <strong>(FBI)</strong>.</em></p>
+        <p>Aquí encontrarás información sobre sus servicios de transporte interprovincial, horarios, tarifas y noticias relacionadas con esta flota.</p>
+
+        <search>
+            <form action="index.html" method="get">
+                <label for="buscar-fbi">Buscar rutas, servicios o noticias:</label>
+                <input type="search" id="buscar-fbi" name="q" placeholder="Ej. Babahoyo - Guayaquil">
+                <button type="submit">Buscar</button>
+            </form>
+        </search>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="#rutas">Rutas y servicios</a></li>
+                <li><a href="#historia-avisos">Historia y avisos</a></li>
+                <li><a href="tramite.html">Reserva de pasaje en línea</a></li>
+                <li><a href="https://www.cooperativafbi.ec/">Sitio oficial de la cooperativa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="presentacion">
+            <h2>Presentación y reserva en línea</h2>
+            <p>Cabe resaltar que la flota ofrece servicios de transporte confiables y seguros para sus pasajeros. La cooperativa se esfuerza por brindar un servicio de calidad y comodidad en cada viaje, asegurando que los pasajeros lleguen a su destino de manera eficiente y segura.</p>
+            <p><a href="tramite.html">Ir al formulario de reserva de pasaje (tramite.html)</a></p>
+
+            <picture>
+                <source srcset="FBI3.webp" type="image/webp">
+                <img src="FBI3.jpg" alt="Logo y unidad de la Flota Babahoyo Interprovincial" width="500" height="300">
+            </picture>
+        </section>
+
+        <section id="rutas">
+            <h2>Rutas y tarifas</h2>
+            <ul>
+                <li>Babahoyo - Guayaquil</li>
+                <li>Guayaquil - Babahoyo</li>
+                <li>Babahoyo - Baba</li>
+                <li>Paradas en Baba, Jujan, Yaguachi y Tres Postes.</li>
+            </ul>
+
+            <img src="FBI2.jpg" alt="Unidad de la Flota Babahoyo Interprovincial en servicio" width="500" height="300">
+
+            <h3>Información de servicios</h3>
+            <table>
+                <caption>Tabla de tarifas y horarios de la FBI</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Ruta</th>
+                        <th scope="col">Tarifa</th>
+                        <th scope="col">Horario (lunes - domingo)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Babahoyo - Guayaquil</td>
+                        <td>$2.52</td>
+                        <td><time datetime="05:00">05:00 AM</time> - <time datetime="21:00">09:00 PM</time></td>
+                    </tr>
+                    <tr>
+                        <td>Guayaquil - Babahoyo</td>
+                        <td>$2.52</td>
+                        <td><time datetime="05:00">05:00 AM</time> - <time datetime="21:00">09:00 PM</time></td>
+                    </tr>
+                    <tr>
+                        <td>Babahoyo - Baba</td>
+                        <td>$1.01</td>
+                        <td><time datetime="05:00">05:00 AM</time> - <time datetime="21:00">09:00 PM</time></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="historia-avisos">
+            <h2>Historia, comunicados y multimedia</h2>
+
+            <article>
+                <h3>Historia de la Flota Babahoyo Interprovincial</h3>
+                <p>La FLOTA BABAHOYO INTERPROVINCIAL, más conocida como FBI, está llena de historia y tradición, siendo una de las cooperativas de transporte más importantes del país. Su historia se remonta al <time datetime="1959-05-15">15 de mayo de 1959</time> cuando se fundó en Babahoyo, convirtiéndose en una de las cooperativas de transporte más antiguas del Ecuador.</p>
+                <figure>
+                    <img src="FBIpng.png" alt="Imagen conmemorativa de la Flota Babahoyo Interprovincial" width="500" height="600">
+                    <figcaption>Imagen conmemorativa de la Flota Babahoyo Interprovincial</figcaption>
+                </figure>
+            </article>
+
+            <article aria-labelledby="titulo-aviso-audio">
+                <h3 id="titulo-aviso-audio">Comunicado importante</h3>
+                <audio controls preload="metadata" aria-describedby="transcripcion-aviso">
+                    <source src="Grabación2.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+                <div id="transcripcion-aviso">
+                    <details>
+                        <summary>Transcripción del audio</summary>
+                        <p>Flota Babahoyo Interprovincial, servicios que acompañan tu viaje: facturación electrónica, rastreo de encomiendas, afiliación de estudiantes, sorteos, seguridad, puntualidad y compromiso.</p>
+                    </details>
+                </div>
+            </article>
+
+            <article>
+                <h3>Video promocional</h3>
+                <video controls poster="fbi-imagen.jpg" preload="metadata" width="600" height="400">
+                    <source src="Video_propio.mp4" type="video/mp4">
+                    <track src="subtitulos-es.vtt" kind="subtitles" srclang="es" label="Español" default>
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </article>
+        </section>
+
+        <aside aria-label="Medios de comunicación y ubicación">
+            <h2>Medios de comunicación</h2>
+            <ol>
+                <li>CORREO: <a href="mailto:info@cooperativafbi.ec">info@cooperativafbi.ec</a></li>
+                <li>TELÉFONO: <a href="tel:+593993538717">099 353 8717</a></li>
+                <li>WHATSAPP: <a href="https://wa.me/593993538717">+593 99 353 8717</a></li>
+                <li><a href="https://www.cooperativafbi.ec/">Sitio oficial de la cooperativa</a></li>
+            </ol>
+
+            <h3>Ubicación</h3>
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps?q=Flota+Babahoyo+Interprovincial,+Sucre+y+Av.+5+de+Junio,+Babahoyo,+Ecuador&output=embed" title="Ubicación Flota Babahoyo Interprovincial" width="550" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <address>
+            Flota Babahoyo Interprovincial (FBI) - Sucre y Av. 5 de Junio, Babahoyo, Ecuador.<br>
+            Correo: <a href="mailto:info@cooperativafbi.ec">info@cooperativafbi.ec</a> | Teléfono: <a href="tel:+593993538717">099 353 8717</a>
+        </address>
+    </footer>
+
+</body>
+</html>
